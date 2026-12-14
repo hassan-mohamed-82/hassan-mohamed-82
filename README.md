@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Hassan Mohamed</h1>
-<h3 align="center">Back-End Developer</h3>
+<h3 align="center">Software Engineer</h3>
 
 ---
 
@@ -79,7 +79,7 @@ I focus on:
 
 ## 💼 Professional Experience
 
-### **Backend Developer – Deep System** *(Present)*
+### **Backend Developer – Deep Systems** *(Present)*
 - Building and maintaining backend services and APIs
 - Working with relational databases (**MySQL**, **PostgreSQL**) and modern backend stacks
 - Focusing on clean architecture, performance, and reliable production deployments
