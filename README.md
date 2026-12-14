@@ -93,7 +93,6 @@ I focus on:
 
 ---
 
-## 📊 GitHub Stats  
-
+```md
 ![Hassan's GitHub stats](https://github-readme-stats.vercel.app/api?username=hs301443&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hs301443&layout=compact&theme=tokyonight)
