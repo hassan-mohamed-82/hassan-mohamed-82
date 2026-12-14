@@ -1,10 +1,10 @@
 <h1 align="center">Hi 👋, I'm Hassan Mohamed</h1>
-<h3 align="center">Back-End Developer </h3>
+<h3 align="center">Back-End Developer</h3>
 
 ---
 
 ## 🔥 About Me
-I'm a Computer Science graduate and passionate **Back-End Developer** with strong experience building scalable and secure APIs using **Node.js**, **Express.js**, **TypeScript**, **Django**, and relational/noSQL databases.
+I'm a Computer Science graduate and passionate **Back-End Developer** with strong experience building scalable and secure APIs using **Node.js**, **Express.js**, **TypeScript**, **Java (Spring Boot)**, **Django**, and relational/NoSQL databases (**MySQL**, **PostgreSQL**, **MongoDB**).
 
 I focus on:
 - Building clean and modular architectures  
@@ -17,24 +17,25 @@ I focus on:
 ## 🛠 Tech Stack
 
 ### **Languages**
-<img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/javascript.png">  <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/typescript.png">  <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/python.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c++.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c%23.png"> 
+<img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/javascript.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/typescript.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/java.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/python.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c++.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c%23.png"> 
 
 ### **Backend Frameworks**
-<img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/node_js.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/express.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/fastapi.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/nest_js.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/npm.png">
+<img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/node_js.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/express.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/nest_js.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/spring_boot.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/django.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/fastapi.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/npm.png">
 
 ### **Databases**
-<img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mongodb.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/postgresql.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mssql.png"> <img height="50" src="icons/mongoose.png">  <img height="50" src="icons/drizzleorm.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/firebase.png">
+<img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/postgresql.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mongodb.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mssql.png"> <img height="50" src="icons/mongoose.png"> <img height="50" src="icons/drizzleorm.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/firebase.png">
 
 ### **Core Skills**
 - RESTful API Development
 - JWT Authentication & OAuth2 
-- MVC Architecture  
+- MVC & Microservices Architecture  
 - Error Handling & Middleware  
 - FCM (Firebase Cloud Messaging)  
-- Deployment (Render, Railway, Plesk, Heroku)  
+- Deployment (Docker, Render, Railway, Plesk, Heroku)  
 - Cloudinary Integration
 
   <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/git.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/docker.png"> <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/postman.png">
+
 ---
 
 ## 📌 Featured Projects
@@ -77,6 +78,12 @@ I focus on:
 ---
 
 ## 💼 Professional Experience
+
+### **Backend Developer – Deep System** *(Present)*
+- Building and maintaining backend services and APIs
+- Working with relational databases (**MySQL**, **PostgreSQL**) and modern backend stacks
+- Focusing on clean architecture, performance, and reliable production deployments
+
 ### **Backend Developer – Wego Station**
 - Built backend services using Node.js & TypeScript  
 - Integrated Google/Facebook authentication  
@@ -87,8 +94,6 @@ I focus on:
 ---
 
 ## 📊 GitHub Stats  
-(You can enable this after adding the `github-readme-stats` service)
 
-```md
 ![Hassan's GitHub stats](https://github-readme-stats.vercel.app/api?username=hs301443&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hs301443&layout=compact&theme=tokyonight)
